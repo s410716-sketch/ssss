@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['crosswalk', 'traffic light']
+
+roboflow:
+  workspace: -kfzel
+  project: crosswalk-jbwsz
+  version: 9
+  license: Private
+  url: https://app.roboflow.com/-kfzel/crosswalk-jbwsz/9
